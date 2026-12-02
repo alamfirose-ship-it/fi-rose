@@ -165,10 +165,16 @@ def main():
             f.write(f"file '{p}'\n")
     run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", f"{tmp}/list.txt",
          "-c", "copy", f"{tmp}/video.mp4"])
-    mv = spec.get("music_vol", 0.16)
-    af = (f"[1:a]adelay={int(lead * 1000)}|{int(lead * 1000)},volume=1.0[vo];"
-          f"[2:a]volume={mv},afade=t=out:st={total - 2.5:.2f}:d=2.5[mu];"
-          f"[vo][mu]amix=inputs=2:duration=longest:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]")
+    # Music mix (user rule 2026-12-02): voice normalised to about -16 LUFS, music normalised then
+    # kept low (gain ~0.05-0.07) and ducked under the voice with sidechaincompress, so the voice
+    # is always clearly audible (>= 20 dB above the music).
+    mv = spec.get("music_vol", 0.06)
+    af = (f"[1:a]aresample=48000,adelay={int(lead * 1000)}|{int(lead * 1000)},"
+          f"loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000,asplit=2[vo][sc];"
+          f"[2:a]aresample=48000,loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000,volume={mv},"
+          f"afade=t=out:st={total - 2.5:.2f}:d=2.5[mu0];"
+          f"[mu0][sc]sidechaincompress=threshold=0.02:ratio=8:attack=20:release=400[mu];"
+          f"[vo][mu]amix=inputs=2:duration=first:normalize=0,apad,alimiter=limit=0.89[a]")
     out = spec["out"]
     run(["ffmpeg", "-y", "-v", "error", "-i", f"{tmp}/video.mp4", "-i", spec["voice"],
          "-stream_loop", "-1", "-i", spec["music"], "-filter_complex", af,
