@@ -1,0 +1,220 @@
+{
+ "scenes": [
+  {
+   "img": "/tmp/claude-0/-home-claude-fi-rose/ac2c923a-040e-5a21-a9ae-f3e0a1fb95c2/scratchpad/in/street.png",
+   "s": 0.0
+  },
+  {
+   "img": "/tmp/claude-0/-home-claude-fi-rose/ac2c923a-040e-5a21-a9ae-f3e0a1fb95c2/scratchpad/in/map.png",
+   "s": 5.529999999999999
+  },
+  {
+   "img": "/tmp/claude-0/-home-claude-fi-rose/ac2c923a-040e-5a21-a9ae-f3e0a1fb95c2/scratchpad/in/street.png",
+   "s": 11.85
+  },
+  {
+   "img": "/tmp/claude-0/-home-claude-fi-rose/ac2c923a-040e-5a21-a9ae-f3e0a1fb95c2/scratchpad/in/study.png",
+   "s": 16.41
+  },
+  {
+   "img": "/tmp/claude-0/-home-claude-fi-rose/ac2c923a-040e-5a21-a9ae-f3e0a1fb95c2/scratchpad/in/street.png",
+   "s": 19.53
+  },
+  {
+   "img": "/tmp/claude-0/-home-claude-fi-rose/ac2c923a-040e-5a21-a9ae-f3e0a1fb95c2/scratchpad/in/study.png",
+   "s": 28.490000000000002
+  },
+  {
+   "img": "/tmp/claude-0/-home-claude-fi-rose/ac2c923a-040e-5a21-a9ae-f3e0a1fb95c2/scratchpad/in/map.png",
+   "s": 34.09
+  },
+  {
+   "img": "/tmp/claude-0/-home-claude-fi-rose/ac2c923a-040e-5a21-a9ae-f3e0a1fb95c2/scratchpad/in/brickfield.png",
+   "s": 36.143
+  },
+  {
+   "img": "/tmp/claude-0/-home-claude-fi-rose/ac2c923a-040e-5a21-a9ae-f3e0a1fb95c2/scratchpad/in/study.png",
+   "s": 40.97
+  },
+  {
+   "img": "/tmp/claude-0/-home-claude-fi-rose/ac2c923a-040e-5a21-a9ae-f3e0a1fb95c2/scratchpad/in/map.png",
+   "s": 48.09
+  },
+  {
+   "img": "/tmp/claude-0/-home-claude-fi-rose/ac2c923a-040e-5a21-a9ae-f3e0a1fb95c2/scratchpad/in/brickfield.png",
+   "s": 52.161
+  }
+ ],
+ "captions": [
+  {
+   "s": 0.16,
+   "e": 1.68,
+   "t": "স্বাধীনতার মাত্র দুই দিন"
+  },
+  {
+   "s": 1.68,
+   "e": 3.4,
+   "t": "আগে, এক রাতেই হারিয়ে"
+  },
+  {
+   "s": 3.4,
+   "e": 5.68,
+   "t": "গেলেন দেশের সেরা মানুষগুলো!"
+  },
+  {
+   "s": 5.68,
+   "e": 7.733,
+   "t": "উনিশশো একাত্তর সালের ডিসেম্বর।"
+  },
+  {
+   "s": 7.733,
+   "e": 9.92,
+   "t": "পাকিস্তানি বাহিনী তখন হারতে বসেছে।"
+  },
+  {
+   "s": 9.92,
+   "e": 11.52,
+   "t": "ঢাকা শহরে কারফিউ।"
+  },
+  {
+   "s": 11.52,
+   "e": 13.84,
+   "t": "আর সেই অন্ধকারে, চৌদ্দই ডিসেম্বরের"
+  },
+  {
+   "s": 13.84,
+   "e": 15.48,
+   "t": "রাতে, ঘর থেকে তুলে নেওয়া"
+  },
+  {
+   "s": 15.48,
+   "e": 18.0,
+   "t": "হলো দুইশোরও বেশি শিক্ষক, ডাক্তার,"
+  },
+  {
+   "s": 18.0,
+   "e": 19.68,
+   "t": "সাংবাদিক আর লেখককে।"
+  },
+  {
+   "s": 19.68,
+   "e": 21.76,
+   "t": "কাজটা করেছিল আলবদর আর আলশামস"
+  },
+  {
+   "s": 21.76,
+   "e": 24.16,
+   "t": "বাহিনী, পাকিস্তানি সেনাবাহিনীর মদদে।"
+  },
+  {
+   "s": 24.16,
+   "e": 25.84,
+   "t": "চোখ বেঁধে, হাত পেছনে"
+  },
+  {
+   "s": 25.84,
+   "e": 27.08,
+   "t": "বেঁধে, তাঁদের নিয়ে যাওয়া"
+  },
+  {
+   "s": 27.08,
+   "e": 28.64,
+   "t": "হলো নির্যাতন কেন্দ্রে।"
+  },
+  {
+   "s": 28.64,
+   "e": 30.64,
+   "t": "নামের তালিকা আগেই তৈরি ছিল।"
+  },
+  {
+   "s": 30.64,
+   "e": 32.72,
+   "t": "উদ্দেশ্য একটাই, নতুন জাতিকে"
+  },
+  {
+   "s": 32.72,
+   "e": 34.24,
+   "t": "মেধাশূন্য করে দেওয়া!"
+  },
+  {
+   "s": 34.24,
+   "e": 36.293,
+   "t": "ষোলোই ডিসেম্বর দেশ স্বাধীন হলো।"
+  },
+  {
+   "s": 36.293,
+   "e": 38.72,
+   "t": "তারপর রায়েরবাজারের ইটখোলা আর মিরপুরে"
+  },
+  {
+   "s": 38.72,
+   "e": 41.12,
+   "t": "পাওয়া গেল অনেকের ক্ষতবিক্ষত দেহ।"
+  },
+  {
+   "s": 41.12,
+   "e": 42.8,
+   "t": "মুনীর চৌধুরী, ডাক্তার ফজলে"
+  },
+  {
+   "s": 42.8,
+   "e": 44.56,
+   "t": "রাব্বী, সেলিনা পারভীন।"
+  },
+  {
+   "s": 44.56,
+   "e": 46.44,
+   "t": "আর শহীদুল্লা কায়সারের মতো অনেকের"
+  },
+  {
+   "s": 46.44,
+   "e": 48.24,
+   "t": "লাশ আজও পাওয়া যায়নি।"
+  },
+  {
+   "s": 48.24,
+   "e": 50.4,
+   "t": "বাংলাপিডিয়ার হিসাবে, সারা দেশে শহীদ"
+  },
+  {
+   "s": 50.4,
+   "e": 52.311,
+   "t": "হন প্রায় এগারোশো বুদ্ধিজীবী।"
+  },
+  {
+   "s": 52.311,
+   "e": 54.24,
+   "t": "তাই আজ, চৌদ্দই ডিসেম্বর,"
+  },
+  {
+   "s": 54.24,
+   "e": 56.0,
+   "t": "শহীদ বুদ্ধিজীবী দিবস।"
+  },
+  {
+   "s": 56.0,
+   "e": 57.173,
+   "t": "আপনার এলাকার কোন শহীদ"
+  },
+  {
+   "s": 57.173,
+   "e": 58.827,
+   "t": "বুদ্ধিজীবীর কথা আপনি জানেন?"
+  },
+  {
+   "s": 58.827,
+   "e": 60.559999999999995,
+   "t": "কমেন্টে লিখুন।"
+  }
+ ],
+ "title": "বিজয়ের মাত্র দুই দিন আগে সেই কালো রাত",
+ "emoji": "🕯",
+ "voice": "/tmp/claude-0/-home-claude-fi-rose/ac2c923a-040e-5a21-a9ae-f3e0a1fb95c2/scratchpad/in/voice.mp3",
+ "music": "/tmp/claude-0/-home-claude-fi-rose/ac2c923a-040e-5a21-a9ae-f3e0a1fb95c2/scratchpad/in/music.mp3",
+ "out": "/tmp/claude-0/-home-claude-fi-rose/ac2c923a-040e-5a21-a9ae-f3e0a1fb95c2/scratchpad/base.mp4",
+ "tmp": "/tmp/claude-0/-home-claude-fi-rose/ac2c923a-040e-5a21-a9ae-f3e0a1fb95c2/scratchpad/tmp",
+ "font": "/tmp/claude-0/-home-claude-fi-rose/ac2c923a-040e-5a21-a9ae-f3e0a1fb95c2/scratchpad/font/NotoBn.ttf",
+ "brand": "",
+ "music_vol": 0.06,
+ "tail": 1.5
+}
