@@ -1,0 +1,245 @@
+{
+ "scenes": [
+  {
+   "img": "/tmp/claude-0/-home-claude-fi-rose/fb8e7c26-2d20-59a1-851d-365ddaa0b30a/scratchpad/in/balloon.png",
+   "s": 0.0
+  },
+  {
+   "img": "/tmp/claude-0/-home-claude-fi-rose/fb8e7c26-2d20-59a1-851d-365ddaa0b30a/scratchpad/in/closeup.png",
+   "s": 6.7299999999999995
+  },
+  {
+   "img": "/tmp/claude-0/-home-claude-fi-rose/fb8e7c26-2d20-59a1-851d-365ddaa0b30a/scratchpad/in/palace.png",
+   "s": 13.743
+  },
+  {
+   "img": "/tmp/claude-0/-home-claude-fi-rose/fb8e7c26-2d20-59a1-851d-365ddaa0b30a/scratchpad/in/map.png",
+   "s": 18.89
+  },
+  {
+   "img": "/tmp/claude-0/-home-claude-fi-rose/fb8e7c26-2d20-59a1-851d-365ddaa0b30a/scratchpad/in/closeup.png",
+   "s": 23.37
+  },
+  {
+   "img": "/tmp/claude-0/-home-claude-fi-rose/fb8e7c26-2d20-59a1-851d-365ddaa0b30a/scratchpad/in/map.png",
+   "s": 25.437
+  },
+  {
+   "img": "/tmp/claude-0/-home-claude-fi-rose/fb8e7c26-2d20-59a1-851d-365ddaa0b30a/scratchpad/in/treetopb.png",
+   "s": 29.610000000000003
+  },
+  {
+   "img": "/tmp/claude-0/-home-claude-fi-rose/fb8e7c26-2d20-59a1-851d-365ddaa0b30a/scratchpad/in/treeb.png",
+   "s": 32.89
+  },
+  {
+   "img": "/tmp/claude-0/-home-claude-fi-rose/fb8e7c26-2d20-59a1-851d-365ddaa0b30a/scratchpad/in/grave.png",
+   "s": 41.53
+  },
+  {
+   "img": "/tmp/claude-0/-home-claude-fi-rose/fb8e7c26-2d20-59a1-851d-365ddaa0b30a/scratchpad/in/palace.png",
+   "s": 46.57
+  },
+  {
+   "img": "/tmp/claude-0/-home-claude-fi-rose/fb8e7c26-2d20-59a1-851d-365ddaa0b30a/scratchpad/in/grave.png",
+   "s": 50.89
+  },
+  {
+   "img": "/tmp/claude-0/-home-claude-fi-rose/fb8e7c26-2d20-59a1-851d-365ddaa0b30a/scratchpad/in/balloon.png",
+   "s": 56.33
+  }
+ ],
+ "captions": [
+  {
+   "s": 0.16,
+   "e": 2.08,
+   "t": "ঢাকার আকাশে প্রথম উড়েছিলেন"
+  },
+  {
+   "s": 2.08,
+   "e": 3.6,
+   "t": "এক বিদেশি তরুণী!"
+  },
+  {
+   "s": 3.6,
+   "e": 4.96,
+   "t": "আর সেই ওড়াই ছিল"
+  },
+  {
+   "s": 4.96,
+   "e": 6.88,
+   "t": "তাঁর জীবনের শেষ ওড়া!"
+  },
+  {
+   "s": 6.88,
+   "e": 9.32,
+   "t": "আঠারোশো বিরানব্বই সালের ষোলোই মার্চ।"
+  },
+  {
+   "s": 9.32,
+   "e": 11.6,
+   "t": "নবাব আহসানউল্লাহর আমন্ত্রণে ঢাকায় এলেন"
+  },
+  {
+   "s": 11.6,
+   "e": 13.893,
+   "t": "মার্কিন বেলুনচারী জিনেট ভান তাসেল।"
+  },
+  {
+   "s": 13.893,
+   "e": 15.76,
+   "t": "বুড়িগঙ্গার দুই পাড়ে হাজার হাজার"
+  },
+  {
+   "s": 15.76,
+   "e": 17.91,
+   "t": "মানুষ, নদীতে নৌকার ভিড়!"
+  },
+  {
+   "s": 17.91,
+   "e": 19.72,
+   "t": "পরিকল্পনা ছিল, নদীর ওপার"
+  },
+  {
+   "s": 19.72,
+   "e": 21.32,
+   "t": "থেকে বেলুনে উড়ে প্যারাসুটে"
+  },
+  {
+   "s": 21.32,
+   "e": 23.24,
+   "t": "নামবেন আহসান মঞ্জিলের ছাদে।"
+  },
+  {
+   "s": 23.24,
+   "e": 24.24,
+   "t": "বেলুন উঠল প্রায়"
+  },
+  {
+   "s": 24.24,
+   "e": 25.587,
+   "t": "ছয় হাজার ফুট!"
+  },
+  {
+   "s": 25.587,
+   "e": 27.2,
+   "t": "কিন্তু বাতাস তাঁকে ভাসিয়ে নিল"
+  },
+  {
+   "s": 27.2,
+   "e": 29.76,
+   "t": "বহুদূর, আজকের শাহবাগ-রমনার দিকে।"
+  },
+  {
+   "s": 29.76,
+   "e": 31.2,
+   "t": "নবাবের বাগানের এক উঁচু"
+  },
+  {
+   "s": 31.2,
+   "e": 33.04,
+   "t": "গাছে আটকে গেল প্যারাসুট!"
+  },
+  {
+   "s": 33.04,
+   "e": 34.44,
+   "t": "উদ্ধারে এল পুলিশ।"
+  },
+  {
+   "s": 34.44,
+   "e": 35.76,
+   "t": "বাঁশের সঙ্গে বাঁশ বেঁধে"
+  },
+  {
+   "s": 35.76,
+   "e": 37.2,
+   "t": "তাঁকে নামতে বলা হলো।"
+  },
+  {
+   "s": 37.2,
+   "e": 39.2,
+   "t": "মাঝপথেই ঘটল সর্বনাশ!"
+  },
+  {
+   "s": 39.2,
+   "e": 41.68,
+   "t": "বাঁশসহ তিনি আছড়ে পড়লেন মাটিতে।"
+  },
+  {
+   "s": 41.68,
+   "e": 42.4,
+   "t": "দুই দিন পর"
+  },
+  {
+   "s": 42.4,
+   "e": 43.653,
+   "t": "মারা গেলেন জিনেট।"
+  },
+  {
+   "s": 43.653,
+   "e": 44.76,
+   "t": "গির্জার নথিতে বয়স"
+  },
+  {
+   "s": 44.76,
+   "e": 46.72,
+   "t": "লেখা, মাত্র চব্বিশ!"
+  },
+  {
+   "s": 46.72,
+   "e": 48.64,
+   "t": "ঢাকাবাসী দুষল পুলিশকে, আর"
+  },
+  {
+   "s": 48.64,
+   "e": 51.04,
+   "t": "ইংরেজ কাগজ দুষল ঢাকাবাসীকে।"
+  },
+  {
+   "s": 51.04,
+   "e": 52.16,
+   "t": "আজও তিনি শুয়ে আছেন"
+  },
+  {
+   "s": 52.16,
+   "e": 53.68,
+   "t": "পুরান ঢাকার নারিন্দার খ্রিস্টান"
+  },
+  {
+   "s": 53.68,
+   "e": 56.48,
+   "t": "কবরস্থানে, নামফলকহীন এক কবরে।"
+  },
+  {
+   "s": 56.48,
+   "e": 58.08,
+   "t": "ঢাকার আকাশ প্রথম ছুঁয়েছিলেন"
+  },
+  {
+   "s": 58.08,
+   "e": 59.12,
+   "t": "যিনি, তাঁর নাম কি"
+  },
+  {
+   "s": 59.12,
+   "e": 60.24,
+   "t": "আপনি আগে জানতেন?"
+  },
+  {
+   "s": 60.24,
+   "e": 62.0,
+   "t": "কমেন্টে জানান!"
+  }
+ ],
+ "title": "ঢাকার আকাশে প্রথম ওড়া তরুণীর করুণ পরিণতি",
+ "emoji": "😱",
+ "voice": "/tmp/claude-0/-home-claude-fi-rose/fb8e7c26-2d20-59a1-851d-365ddaa0b30a/scratchpad/in/voice.mp3",
+ "music": "/tmp/claude-0/-home-claude-fi-rose/fb8e7c26-2d20-59a1-851d-365ddaa0b30a/scratchpad/in/music.mp3",
+ "out": "/tmp/claude-0/-home-claude-fi-rose/fb8e7c26-2d20-59a1-851d-365ddaa0b30a/scratchpad/base.mp4",
+ "tmp": "/tmp/claude-0/-home-claude-fi-rose/fb8e7c26-2d20-59a1-851d-365ddaa0b30a/scratchpad/tmp",
+ "font": "/tmp/claude-0/-home-claude-fi-rose/fb8e7c26-2d20-59a1-851d-365ddaa0b30a/scratchpad/f/font.ttf",
+ "brand_font": "/tmp/claude-0/-home-claude-fi-rose/fb8e7c26-2d20-59a1-851d-365ddaa0b30a/scratchpad/f/font.ttf",
+ "brand": "",
+ "music_vol": 0.15,
+ "tail": 1.8
+}
